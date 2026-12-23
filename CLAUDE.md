@@ -14,7 +14,8 @@ IDs, and anything secret. Private notes live in the private notes repo.
 - Dedup: the script skips confirmation codes already in the Sheet (column F).
 
 ## Apps Script
-- Lives in Google, not in this repo. Local copy via `clasp` (file is `Code.js`).
+- Lives in Google, not in this repo (it holds private details). Saved copy: private
+  notes repo, `projects/Flight Tracker/flight-log-script` (`clasp`, file is `Code.gs`).
 - Publish: `clasp push -f`. Refresh: `clasp pull`.
 - After a push, close and reopen the editor tab. Cmd+R alone doesn't refresh
   the Run dropdown.
